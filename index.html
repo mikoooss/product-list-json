@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Product list with cart</title>
+</head>
+<body>
+  <div class="desserts-container">
+    <input type="text" placeholder="Search for desserts ...">
+    <h1 class="text-desserts">Desserts</h1>
+    <div class="nine-desserts">
+      <div class="first-row-desserts">
+        <div class="fst">
+          <div class="first-container">
+          <div class="first-dessert">
+            <img src="assets/images/image-waffle-desktop.jpg" class="desert-img first">
+            <div class="first-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="first-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="first-d">
+              <p class="first-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="first-i">
+            </div>
+          </div>
+          <span class="dessert">Waffle</span>
+          <p class="dessert-name">Waffle with berries</p>
+          <p class="price">$6.50</p>
+        </div>
+        <div class="second-container">
+          <div class="second-dessert">
+            <img src="assets/images/image-creme-brulee-desktop.jpg" class="desert-img second">
+            <div class="second-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="second-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="second-d">
+              <p class="second-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="second-i">
+            </div>
+          </div>
+          <span class="dessert">Crème Brûlée</span>
+          <p class="dessert-name">  Vanilla Bean Crème Brûlée</p>
+          <p class="price">$7.00</p>
+        </div>
+        <div class="third-container">
+          <div class="third-dessert">
+            <img src="assets/images/image-macaron-desktop.jpg" class="desert-img third">
+            <div class="third-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="third-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="third-d">
+              <p class="third-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="third-i">
+            </div>
+          </div>
+          <span class="dessert">Macaron</span>
+          <p class="dessert-name">Macaron Mix of Five</p>
+          <p class="price">$8.00</p>
+        </div>
+        </div>
+        <div class="ffs">
+          <div class="fourth-container">
+          <div class="fourth-dessert">
+            <img src="assets/images/image-tiramisu-desktop.jpg" class="desert-img fourth">
+            <div class="fourth-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="fourth-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="fourth-d">
+              <p class="fourth-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="fourth-i">
+            </div>
+          </div>
+          <span class="dessert">Tiramisu</span>
+          <p class="dessert-name">Classic Tiramisu</p>
+          <p class="price">$5.50</p>
+        </div>
+        <div class="fifth-container">
+          <div class="fifth-dessert">
+            <img src="assets/images/image-baklava-desktop.jpg" class="desert-img fifth">
+            <div class="fifth-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="fifth-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="fifth-d">
+              <p class="fifth-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="fifth-i">
+            </div>
+          </div>
+          <span class="dessert">Baklava</span>
+          <p class="dessert-name">Pistachio Baklava</p>
+          <p class="price">$4.00</p>
+        </div>
+        <div class="sixth-container">
+          <div class="sixth-dessert">
+            <img src="assets/images/image-meringue-desktop.jpg" class="desert-img sixth">
+            <div class="sixth-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="sixth-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="sixth-d">
+              <p class="sixth-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="sixth-i">
+            </div>
+          </div>
+          <span class="dessert">Pie</span>
+          <p class="dessert-name">Lemon Meringue Pie</p>
+          <p class="price">$5.00</p>
+        </div>
+        </div>
+        <div class="sen">
+          <div class="seventh-container">
+          <div class="seventh-dessert">
+            <img src="assets/images/image-cake-desktop.jpg" class="desert-img seventh">
+            <div class="seventh-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="seventh-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="seventh-d">
+              <p class="seventh-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="seventh-i">
+            </div>
+          </div>
+          <span class="dessert">Cake</span>
+          <p class="dessert-name">Red Velvet Cake</p>
+          <p class="price">$4.50</p>
+        </div>
+        <div class="eight-container">
+          <div class="eight-dessert">
+            <img src="assets/images/image-brownie-desktop.jpg" class="desert-img eight">
+            <div class="eight-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="eight-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="eight-d">
+              <p class="eight-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="eight-i">
+            </div>
+          </div>
+          <span class="dessert">Brownie</span>
+          <p class="dessert-name">Salted Caramel Brownie</p>
+          <p class="price">$5.50</p>
+        </div>
+        <div class="ninth-container">
+          <div class="ninth-dessert">
+            <img src="assets/images/image-panna-cotta-desktop.jpg" class="desert-img ninth">
+            <div class="ninth-btn">
+              <img src="assets/images/icon-add-to-cart.svg" class="cart-icon">
+              <p>Add to Cart</p>
+            </div>
+            <div class="ninth-order hidden">
+              <img src="assets/images/icon-increment-quantity.svg" class="ninth-d">
+              <p class="ninth-count">1</p>
+              <img src="assets/images/icon-decrement-quantity.svg" class="ninth-i">
+            </div>
+          </div>
+          <span class="dessert">Panna Cotta</span>
+          <p class="dessert-name">Vanilla Panna Cotta</p>
+          <p class="price">$6.50</p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <style>
+    body {
+      background-color: #FCF8F5;
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      padding: 2%;
+    }
+    input {
+      background-color: transparent;
+      padding: 10px;
+      border-radius: 25px;
+      width: 25%;
+    }
+    .first-container, .second-container, .third-container, .fourth-container, .fifth-container, .sixth-container, .seventh-container, .eight-container, .ninth-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      flex: 1;
+    }
+    .row {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      gap: 2rem;
+    }
+    .fst, .ffs, .sen {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 1rem;
+    }
+    .desert-img {
+      width: 100%;
+      border-radius: 5px;
+    }
+    .first-dessert, .second-dessert, .third-dessert, .fourth-dessert, .fifth-dessert, .sixth-dessert, .seventh-dessert, .eight-dessert, .ninth-dessert {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .dessert {
+      font-size: 14px;
+      opacity: 0.5;
+    }
+    .dessert-name {
+      font-weight: 600;
+      height: 0;
+      color: #1C0B04;
+    }
+    .cart-text {
+      color: #C73B0F;
+    }
+    .price {
+      color: #C73B0F;
+      font-weight: 600;
+    }
+    h1, .added-text {
+      color: #1C0B04;
+    }
+    .text-desserts {
+      height: 0;
+    }
+    .desserts-container {
+      display: flex;
+      flex-direction: column;
+      width: 60%;
+      padding-left: 5%;
+      gap: 2rem;
+    }
+    .first-row-desserts {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .cart {
+      width: 40%;
+      padding-right: 5%;
+    }
+    .cart-container {
+      display: flex;
+      flex-direction: column;
+      background-color: white;
+      padding: 5%;
+      border-radius: 5px;
+    }
+    .empty {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: #1C0B04;
+    }
+    .first-btn, .second-btn, .third-btn, .fourth-btn, .fifth-btn, .sixth-btn, .seventh-btn, .eight-btn, .ninth-btn {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      top: -20px;
+      background-color: white;
+      border: 1px solid #1c0b0430;
+      color: #1C0B04;
+      border-radius: 50px;
+      height: 35px;
+      width: 140px;
+      gap: 0.5rem;
+    }
+    .cart-icon {
+      width: 16%;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .first-order, .second-order, .third-order, .fourth-order, .fifth-order, .sixth-order, .seventh-order, .eight-order, .ninth-order {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: center;
+      position: relative;
+      top: -20px;
+      background-color: #C73B0F;
+      border: 1px solid #1c0b0430;
+      color: white;
+      border-radius: 50px;
+      height: 35px;
+      width: 140px;
+      gap: 0.5rem;
+    }
+    .nine-desserts {
+      display: grid;
+      grid-template-columns: repeat(3, fr);
+      gap: 1rem;
+      align-content: start;
+      align-items: start;
+    }
+    .dessert-card {
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      width: 33%;
+      max-width: calc(33%);
+    }
+  </style>
+  <script>
+    let allDesserts = []
+
+    async function loadDesserts() {
+      const response = await fetch('data.json')
+      const data = await response.json()
+      allDesserts = data.products
+      renderDesserts(allDesserts)
+    }
+
+    function renderDesserts(desserts) {
+      const container = document.querySelector(".nine-desserts")
+  container.innerHTML = desserts.map(d => `
+    <div class="dessert-card">
+      <img src="${d.image}" class="desert-img">
+      <span class="dessert">${d.name}</span>
+      <p class="dessert-name">${d.fullname}</p>
+      <p class="price">${d.price}</p>
+    </div>
+  `).join('')
+    }
+
+    document.querySelector('input').addEventListener('keyup', function() {
+      const query = this.value.toLowerCase()
+      const filtered = allDesserts.filter(d =>
+        d.name.toLowerCase().includes(query) ||
+        d.fullname.toLowerCase().includes(query)
+      )
+      renderDesserts(filtered)
+    })
+
+    loadDesserts()
+  </script>
+</body>
+</html>
